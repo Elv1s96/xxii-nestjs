@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+/dist
+/coverage
+
+# Logs
+log/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS Files
+.DS_Store
+thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment and Secrets
+.env
+*.pem
+cert/
+
+# Storage
+storage_data/
+
+# NestJS
+static/
+public/metacom.js
